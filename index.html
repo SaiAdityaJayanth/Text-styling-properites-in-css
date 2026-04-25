@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Text Styling in CSS</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+      background-color: #f9f9f9;
+    }
+
+    h1 {
+      font-family: 'Georgia', serif;
+      font-size: 36px;
+      font-weight: bold;
+      color: #2c3e50;
+      text-align: center;
+      text-transform: uppercase;
+      letter-spacing: 5px;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.6;
+      color: #34495e;
+      text-align: justify;
+    }
+
+    .italic-text {
+      font-style: italic;
+      color: #8e44ad;
+    }
+
+    .underline-text {
+      text-decoration: underline;
+      color: #e74c3c;
+    }
+
+    .spaced-text {
+      word-spacing: 10px;
+      letter-spacing: 3px;
+      color: #16a085;
+    }
+
+    .shadow-text {
+      font-size: 24px;
+      color: #2980b9;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+  <h1>Text Styling Properties</h1>
+
+  <p>This paragraph shows <span class="italic-text">italic text</span> and 
+     <span class="underline-text">underlined text</span> using CSS properties.</p>
+
+  <p class="spaced-text">This text demonstrates word spacing and letter spacing.</p>
+
+  <p class="shadow-text">This text has a shadow effect applied.</p>
+</body>
+</html>
